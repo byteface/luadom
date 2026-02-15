@@ -1,0 +1,314 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Strict//EN"
+   "http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd">
+<html>
+<meta http-equiv="Content-Type" content="text/html; charset=UTF-8"/>
+<head>
+    <title>luadom API</title>
+    <link rel="stylesheet" href="../ldoc.css" type="text/css" />
+</head>
+<body>
+
+<div id="container">
+
+<div id="product">
+	<div id="product_logo"></div>
+	<div id="product_name"><big><b></b></big></div>
+	<div id="product_description"></div>
+</div> <!-- id="product" -->
+
+
+<div id="main">
+
+
+<!-- Menu -->
+
+<div id="navigation">
+<br/>
+<h1>luadom</h1>
+
+
+<ul>
+  <li><a href="../index.html">Index</a></li>
+</ul>
+
+<h2>Contents</h2>
+<ul>
+<li><a href="#Contents__Timers___setTimeout____setInterval_____console___and__document__helpers">Contents
+ Timers (`setTimeout`, `setInterval`), `console`, and `document` helpers </a></li>
+</ul>
+
+
+<h2>Modules</h2>
+<ul class="nowrap">
+  <li><a href="../modules/luadom.html">luadom</a></li>
+  <li><a href="../modules/dom.html">dom</a></li>
+  <li><a href="../modules/html.html">html</a></li>
+  <li><strong>js</strong></li>
+  <li><a href="../modules/svg.html">svg</a></li>
+</ul>
+<h2>Topics</h2>
+<ul class="">
+  <li><a href="../topics/USAGE.md.html">USAGE</a></li>
+</ul>
+
+</div>
+
+<div id="content">
+
+<h1>Module <code>js</code></h1>
+<p>JS-style timers and DOM helpers.</p>
+<p>
+
+</p>
+
+
+<h2><a href="#Contents__Timers___setTimeout____setInterval_____console___and__document__helpers">Contents
+ Timers (`setTimeout`, `setInterval`), `console`, and `document` helpers </a></h2>
+<table class="function_list">
+	<tr>
+	<td class="name" nowrap><a href="#setTimeout">setTimeout (fn, ms)</a></td>
+	<td class="summary">Run a function once after delay (ms).</td>
+	</tr>
+	<tr>
+	<td class="name" nowrap><a href="#setInterval">setInterval (fn, ms)</a></td>
+	<td class="summary">Run a function repeatedly every delay (ms).</td>
+	</tr>
+	<tr>
+	<td class="name" nowrap><a href="#clearTimeout">clearTimeout (id)</a></td>
+	<td class="summary">Clear a timeout.</td>
+	</tr>
+	<tr>
+	<td class="name" nowrap><a href="#tick">tick ()</a></td>
+	<td class="summary">Manually tick timers.</td>
+	</tr>
+	<tr>
+	<td class="name" nowrap><a href="#run">run (duration_ms)</a></td>
+	<td class="summary">Run a timer loop for N milliseconds.</td>
+	</tr>
+	<tr>
+	<td class="name" nowrap><a href="#console">console</a></td>
+	<td class="summary">Console helpers (log/warn/error).</td>
+	</tr>
+	<tr>
+	<td class="name" nowrap><a href="#document">document</a></td>
+	<td class="summary">Document helpers (createElement, createTextNode, etc.)</td>
+	</tr>
+</table>
+
+<br/>
+<br/>
+
+
+    <h2 class="section-header "><a name="Contents__Timers___setTimeout____setInterval_____console___and__document__helpers"></a>Contents
+ Timers (`setTimeout`, `setInterval`), `console`, and `document` helpers </h2>
+
+    <dl class="function">
+    <dt>
+    <a name = "setTimeout"></a>
+    <strong>setTimeout (fn, ms)</strong>
+    </dt>
+    <dd>
+    Run a function once after delay (ms).
+
+
+    <h3>Parameters:</h3>
+    <ul>
+        <li><span class="parameter">fn</span>
+            <span class="types"><span class="type">function</span></span>
+
+
+
+        </li>
+        <li><span class="parameter">ms</span>
+            <span class="types"><span class="type">number</span></span>
+
+
+
+        </li>
+    </ul>
+
+
+
+
+
+</dd>
+    <dt>
+    <a name = "setInterval"></a>
+    <strong>setInterval (fn, ms)</strong>
+    </dt>
+    <dd>
+    Run a function repeatedly every delay (ms).
+
+
+    <h3>Parameters:</h3>
+    <ul>
+        <li><span class="parameter">fn</span>
+            <span class="types"><span class="type">function</span></span>
+
+
+
+        </li>
+        <li><span class="parameter">ms</span>
+            <span class="types"><span class="type">number</span></span>
+
+
+
+        </li>
+    </ul>
+
+
+
+
+
+</dd>
+    <dt>
+    <a name = "clearTimeout"></a>
+    <strong>clearTimeout (id)</strong>
+    </dt>
+    <dd>
+    Clear a timeout.
+
+
+    <h3>Parameters:</h3>
+    <ul>
+        <li><span class="parameter">id</span>
+            <span class="types"><span class="type">number</span></span>
+
+
+
+        </li>
+    </ul>
+
+
+
+
+
+</dd>
+    <dt>
+    <a name = "tick"></a>
+    <strong>tick ()</strong>
+    </dt>
+    <dd>
+    Manually tick timers.
+
+
+
+
+
+
+
+</dd>
+    <dt>
+    <a name = "run"></a>
+    <strong>run (duration_ms)</strong>
+    </dt>
+    <dd>
+    Run a timer loop for N milliseconds.
+
+
+    <h3>Parameters:</h3>
+    <ul>
+        <li><span class="parameter">duration_ms</span>
+            <span class="types"><span class="type">number</span></span>
+
+
+
+        </li>
+    </ul>
+
+
+
+
+
+</dd>
+    <dt>
+    <a name = "console"></a>
+    <strong>console</strong>
+    </dt>
+    <dd>
+    Console helpers (log/warn/error).
+
+
+    <h3>Fields:</h3>
+    <ul>
+        <li><span class="parameter">log</span>
+
+
+
+        </li>
+        <li><span class="parameter">warn</span>
+
+
+
+        </li>
+        <li><span class="parameter">error</span>
+
+
+
+        </li>
+    </ul>
+
+
+
+
+
+</dd>
+    <dt>
+    <a name = "document"></a>
+    <strong>document</strong>
+    </dt>
+    <dd>
+    Document helpers (createElement, createTextNode, etc.)
+
+
+    <h3>Fields:</h3>
+    <ul>
+        <li><span class="parameter">createElement</span>
+
+
+
+        </li>
+        <li><span class="parameter">createElementNS</span>
+
+
+
+        </li>
+        <li><span class="parameter">createTextNode</span>
+
+
+
+        </li>
+        <li><span class="parameter">createDocumentFragment</span>
+
+
+
+        </li>
+        <li><span class="parameter">createComment</span>
+
+
+
+        </li>
+        <li><span class="parameter">createHTMLDocument</span>
+
+
+
+        </li>
+    </ul>
+
+
+
+
+
+</dd>
+</dl>
+
+
+</div> <!-- id="content" -->
+</div> <!-- id="main" -->
+<div id="about">
+<i>generated by <a href="http://github.com/lunarmodules/LDoc">LDoc 1.5.0</a></i>
+<i style="float:right;">Last updated 2026-02-09 00:45:59 </i>
+</div> <!-- id="about" -->
+</div> <!-- id="container" -->
+</body>
+</html>

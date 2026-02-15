@@ -1,0 +1,774 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Strict//EN"
+   "http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd">
+<html>
+<meta http-equiv="Content-Type" content="text/html; charset=UTF-8"/>
+<head>
+    <title>luadom API</title>
+    <link rel="stylesheet" href="../ldoc.css" type="text/css" />
+</head>
+<body>
+
+<div id="container">
+
+<div id="product">
+	<div id="product_logo"></div>
+	<div id="product_name"><big><b></b></big></div>
+	<div id="product_description"></div>
+</div> <!-- id="product" -->
+
+
+<div id="main">
+
+
+<!-- Menu -->
+
+<div id="navigation">
+<br/>
+<h1>luadom</h1>
+
+
+<ul>
+  <li><a href="../index.html">Index</a></li>
+</ul>
+
+<h2>Contents</h2>
+<ul>
+<li><a href="#Functions">Functions</a></li>
+</ul>
+
+
+<h2>Modules</h2>
+<ul class="nowrap">
+  <li><a href="../modules/luadom.html">luadom</a></li>
+  <li><strong>dom</strong></li>
+  <li><a href="../modules/html.html">html</a></li>
+  <li><a href="../modules/js.html">js</a></li>
+  <li><a href="../modules/svg.html">svg</a></li>
+</ul>
+<h2>Topics</h2>
+<ul class="">
+  <li><a href="../topics/USAGE.md.html">USAGE</a></li>
+</ul>
+
+</div>
+
+<div id="content">
+
+<h1>Module <code>dom</code></h1>
+<p>Core DOM implementation.</p>
+<p>
+
+</p>
+
+
+<h2><a href="#Functions">Functions</a></h2>
+<table class="function_list">
+	<tr>
+	<td class="name" nowrap><a href="#element">element (tag[, attrs[, ...]])</a></td>
+	<td class="summary">Create an element node.</td>
+	</tr>
+	<tr>
+	<td class="name" nowrap><a href="#text">text (value)</a></td>
+	<td class="summary">Create a text node.</td>
+	</tr>
+	<tr>
+	<td class="name" nowrap><a href="#raw">raw (value)</a></td>
+	<td class="summary">Create a raw (unescaped) node.</td>
+	</tr>
+	<tr>
+	<td class="name" nowrap><a href="#fragment">fragment (...)</a></td>
+	<td class="summary">Create a document fragment node.</td>
+	</tr>
+	<tr>
+	<td class="name" nowrap><a href="#render">render (node[, opts])</a></td>
+	<td class="summary">Render a node to HTML.</td>
+	</tr>
+	<tr>
+	<td class="name" nowrap><a href="#renderPretty">renderPretty (node[, opts])</a></td>
+	<td class="summary">Render a node to HTML (pretty).</td>
+	</tr>
+	<tr>
+	<td class="name" nowrap><a href="#element">element (tag[, attrs[, ...]])</a></td>
+	<td class="summary">Create an element node.</td>
+	</tr>
+	<tr>
+	<td class="name" nowrap><a href="#text">text (value)</a></td>
+	<td class="summary">Create a text node.</td>
+	</tr>
+	<tr>
+	<td class="name" nowrap><a href="#raw">raw (value)</a></td>
+	<td class="summary">Create a raw (unescaped) node.</td>
+	</tr>
+	<tr>
+	<td class="name" nowrap><a href="#fragment">fragment (...)</a></td>
+	<td class="summary">Create a document fragment node.</td>
+	</tr>
+	<tr>
+	<td class="name" nowrap><a href="#Node:querySelector">Node:querySelector (selector)</a></td>
+	<td class="summary">Find the first matching element by CSS selector.</td>
+	</tr>
+	<tr>
+	<td class="name" nowrap><a href="#Node:querySelectorAll">Node:querySelectorAll (selector)</a></td>
+	<td class="summary">Find all matching elements by CSS selector.</td>
+	</tr>
+	<tr>
+	<td class="name" nowrap><a href="#Node:parentNode">Node:parentNode ()</a></td>
+	<td class="summary">DOM-style traversal helpers.</td>
+	</tr>
+	<tr>
+	<td class="name" nowrap><a href="#Node:querySelector">Node:querySelector (selector)</a></td>
+	<td class="summary">Find the first matching element by CSS selector.</td>
+	</tr>
+	<tr>
+	<td class="name" nowrap><a href="#Node:querySelectorAll">Node:querySelectorAll (selector)</a></td>
+	<td class="summary">Find all matching elements by CSS selector.</td>
+	</tr>
+	<tr>
+	<td class="name" nowrap><a href="#Node:appendChild">Node:appendChild (child)</a></td>
+	<td class="summary">Append a child node.</td>
+	</tr>
+	<tr>
+	<td class="name" nowrap><a href="#Node:removeChild">Node:removeChild (child)</a></td>
+	<td class="summary">Remove a child node.</td>
+	</tr>
+	<tr>
+	<td class="name" nowrap><a href="#render">render (node[, opts])</a></td>
+	<td class="summary">Render a node to HTML.</td>
+	</tr>
+	<tr>
+	<td class="name" nowrap><a href="#renderPretty">renderPretty (node[, opts])</a></td>
+	<td class="summary">Render a node to HTML (pretty).</td>
+	</tr>
+</table>
+
+<br/>
+<br/>
+
+
+    <h2 class="section-header "><a name="Functions"></a>Functions</h2>
+
+    <dl class="function">
+    <dt>
+    <a name = "element"></a>
+    <strong>element (tag[, attrs[, ...]])</strong>
+    </dt>
+    <dd>
+    Create an element node.
+
+
+    <h3>Parameters:</h3>
+    <ul>
+        <li><span class="parameter">tag</span>
+            <span class="types"><a class="type" href="https://www.lua.org/manual/5.4/manual.html#6.4">string</a></span>
+
+
+
+        </li>
+        <li><span class="parameter">attrs</span>
+            <span class="types"><a class="type" href="https://www.lua.org/manual/5.4/manual.html#6.6">table</a></span>
+
+
+
+         (<em>optional</em>)
+        </li>
+        <li><span class="parameter">...</span>
+            <span class="types"><span class="type">any</span></span>
+         children
+         (<em>optional</em>)
+        </li>
+    </ul>
+
+    <h3>Returns:</h3>
+    <ol>
+
+           <span class="types"><a class="type" href="https://www.lua.org/manual/5.4/manual.html#6.6">table</a></span>
+        node
+    </ol>
+
+
+
+
+</dd>
+    <dt>
+    <a name = "text"></a>
+    <strong>text (value)</strong>
+    </dt>
+    <dd>
+    Create a text node.
+
+
+    <h3>Parameters:</h3>
+    <ul>
+        <li><span class="parameter">value</span>
+            <span class="types"><span class="type">any</span></span>
+
+
+
+        </li>
+    </ul>
+
+    <h3>Returns:</h3>
+    <ol>
+
+           <span class="types"><a class="type" href="https://www.lua.org/manual/5.4/manual.html#6.6">table</a></span>
+        node
+    </ol>
+
+
+
+
+</dd>
+    <dt>
+    <a name = "raw"></a>
+    <strong>raw (value)</strong>
+    </dt>
+    <dd>
+    Create a raw (unescaped) node.
+
+
+    <h3>Parameters:</h3>
+    <ul>
+        <li><span class="parameter">value</span>
+            <span class="types"><span class="type">any</span></span>
+
+
+
+        </li>
+    </ul>
+
+    <h3>Returns:</h3>
+    <ol>
+
+           <span class="types"><a class="type" href="https://www.lua.org/manual/5.4/manual.html#6.6">table</a></span>
+        node
+    </ol>
+
+
+
+
+</dd>
+    <dt>
+    <a name = "fragment"></a>
+    <strong>fragment (...)</strong>
+    </dt>
+    <dd>
+    Create a document fragment node.
+
+
+    <h3>Parameters:</h3>
+    <ul>
+        <li><span class="parameter">...</span>
+            <span class="types"><span class="type">any</span></span>
+         children
+        </li>
+    </ul>
+
+    <h3>Returns:</h3>
+    <ol>
+
+           <span class="types"><a class="type" href="https://www.lua.org/manual/5.4/manual.html#6.6">table</a></span>
+        node
+    </ol>
+
+
+
+
+</dd>
+    <dt>
+    <a name = "render"></a>
+    <strong>render (node[, opts])</strong>
+    </dt>
+    <dd>
+    Render a node to HTML.
+
+
+    <h3>Parameters:</h3>
+    <ul>
+        <li><span class="parameter">node</span>
+            <span class="types"><a class="type" href="https://www.lua.org/manual/5.4/manual.html#6.6">table</a></span>
+
+
+
+        </li>
+        <li><span class="parameter">opts</span>
+            <span class="types"><a class="type" href="https://www.lua.org/manual/5.4/manual.html#6.6">table</a></span>
+
+
+
+         (<em>optional</em>)
+        </li>
+    </ul>
+
+    <h3>Returns:</h3>
+    <ol>
+
+           <span class="types"><a class="type" href="https://www.lua.org/manual/5.4/manual.html#6.4">string</a></span>
+
+
+
+    </ol>
+
+
+
+
+</dd>
+    <dt>
+    <a name = "renderPretty"></a>
+    <strong>renderPretty (node[, opts])</strong>
+    </dt>
+    <dd>
+    Render a node to HTML (pretty).
+
+
+    <h3>Parameters:</h3>
+    <ul>
+        <li><span class="parameter">node</span>
+            <span class="types"><a class="type" href="https://www.lua.org/manual/5.4/manual.html#6.6">table</a></span>
+
+
+
+        </li>
+        <li><span class="parameter">opts</span>
+            <span class="types"><a class="type" href="https://www.lua.org/manual/5.4/manual.html#6.6">table</a></span>
+
+
+
+         (<em>optional</em>)
+        </li>
+    </ul>
+
+    <h3>Returns:</h3>
+    <ol>
+
+           <span class="types"><a class="type" href="https://www.lua.org/manual/5.4/manual.html#6.4">string</a></span>
+
+
+
+    </ol>
+
+
+
+
+</dd>
+    <dt>
+    <a name = "element"></a>
+    <strong>element (tag[, attrs[, ...]])</strong>
+    </dt>
+    <dd>
+    Create an element node.
+
+
+    <h3>Parameters:</h3>
+    <ul>
+        <li><span class="parameter">tag</span>
+            <span class="types"><a class="type" href="https://www.lua.org/manual/5.4/manual.html#6.4">string</a></span>
+
+
+
+        </li>
+        <li><span class="parameter">attrs</span>
+            <span class="types"><a class="type" href="https://www.lua.org/manual/5.4/manual.html#6.6">table</a></span>
+
+
+
+         (<em>optional</em>)
+        </li>
+        <li><span class="parameter">...</span>
+            <span class="types"><span class="type">any</span></span>
+         children
+         (<em>optional</em>)
+        </li>
+    </ul>
+
+    <h3>Returns:</h3>
+    <ol>
+
+           <span class="types"><a class="type" href="https://www.lua.org/manual/5.4/manual.html#6.6">table</a></span>
+        node
+    </ol>
+
+
+
+
+</dd>
+    <dt>
+    <a name = "text"></a>
+    <strong>text (value)</strong>
+    </dt>
+    <dd>
+    Create a text node.
+
+
+    <h3>Parameters:</h3>
+    <ul>
+        <li><span class="parameter">value</span>
+            <span class="types"><span class="type">any</span></span>
+
+
+
+        </li>
+    </ul>
+
+    <h3>Returns:</h3>
+    <ol>
+
+           <span class="types"><a class="type" href="https://www.lua.org/manual/5.4/manual.html#6.6">table</a></span>
+        node
+    </ol>
+
+
+
+
+</dd>
+    <dt>
+    <a name = "raw"></a>
+    <strong>raw (value)</strong>
+    </dt>
+    <dd>
+    Create a raw (unescaped) node.
+
+
+    <h3>Parameters:</h3>
+    <ul>
+        <li><span class="parameter">value</span>
+            <span class="types"><span class="type">any</span></span>
+
+
+
+        </li>
+    </ul>
+
+    <h3>Returns:</h3>
+    <ol>
+
+           <span class="types"><a class="type" href="https://www.lua.org/manual/5.4/manual.html#6.6">table</a></span>
+        node
+    </ol>
+
+
+
+
+</dd>
+    <dt>
+    <a name = "fragment"></a>
+    <strong>fragment (...)</strong>
+    </dt>
+    <dd>
+    Create a document fragment node.
+
+
+    <h3>Parameters:</h3>
+    <ul>
+        <li><span class="parameter">...</span>
+            <span class="types"><span class="type">any</span></span>
+         children
+        </li>
+    </ul>
+
+    <h3>Returns:</h3>
+    <ol>
+
+           <span class="types"><a class="type" href="https://www.lua.org/manual/5.4/manual.html#6.6">table</a></span>
+        node
+    </ol>
+
+
+
+
+</dd>
+    <dt>
+    <a name = "Node:querySelector"></a>
+    <strong>Node:querySelector (selector)</strong>
+    </dt>
+    <dd>
+    Find the first matching element by CSS selector.
+
+
+    <h3>Parameters:</h3>
+    <ul>
+        <li><span class="parameter">selector</span>
+            <span class="types"><a class="type" href="https://www.lua.org/manual/5.4/manual.html#6.4">string</a></span>
+
+
+
+        </li>
+    </ul>
+
+    <h3>Returns:</h3>
+    <ol>
+
+           <span class="types"><a class="type" href="https://www.lua.org/manual/5.4/manual.html#6.6">table</a> or <span class="type">nil</span></span>
+
+
+
+    </ol>
+
+
+
+
+</dd>
+    <dt>
+    <a name = "Node:querySelectorAll"></a>
+    <strong>Node:querySelectorAll (selector)</strong>
+    </dt>
+    <dd>
+    Find all matching elements by CSS selector.
+
+
+    <h3>Parameters:</h3>
+    <ul>
+        <li><span class="parameter">selector</span>
+            <span class="types"><a class="type" href="https://www.lua.org/manual/5.4/manual.html#6.4">string</a></span>
+
+
+
+        </li>
+    </ul>
+
+    <h3>Returns:</h3>
+    <ol>
+
+           <span class="types"><a class="type" href="https://www.lua.org/manual/5.4/manual.html#6.6">table</a></span>
+
+
+
+    </ol>
+
+
+
+
+</dd>
+    <dt>
+    <a name = "Node:parentNode"></a>
+    <strong>Node:parentNode ()</strong>
+    </dt>
+    <dd>
+    DOM-style traversal helpers.
+
+
+
+    <h3>Returns:</h3>
+    <ol>
+
+           <span class="types"><a class="type" href="https://www.lua.org/manual/5.4/manual.html#6.6">table</a> or <span class="type">nil</span></span>
+
+
+
+    </ol>
+
+
+
+
+</dd>
+    <dt>
+    <a name = "Node:querySelector"></a>
+    <strong>Node:querySelector (selector)</strong>
+    </dt>
+    <dd>
+    Find the first matching element by CSS selector.
+
+
+    <h3>Parameters:</h3>
+    <ul>
+        <li><span class="parameter">selector</span>
+            <span class="types"><a class="type" href="https://www.lua.org/manual/5.4/manual.html#6.4">string</a></span>
+
+
+
+        </li>
+    </ul>
+
+    <h3>Returns:</h3>
+    <ol>
+
+           <span class="types"><a class="type" href="https://www.lua.org/manual/5.4/manual.html#6.6">table</a> or <span class="type">nil</span></span>
+
+
+
+    </ol>
+
+
+
+
+</dd>
+    <dt>
+    <a name = "Node:querySelectorAll"></a>
+    <strong>Node:querySelectorAll (selector)</strong>
+    </dt>
+    <dd>
+    Find all matching elements by CSS selector.
+
+
+    <h3>Parameters:</h3>
+    <ul>
+        <li><span class="parameter">selector</span>
+            <span class="types"><a class="type" href="https://www.lua.org/manual/5.4/manual.html#6.4">string</a></span>
+
+
+
+        </li>
+    </ul>
+
+    <h3>Returns:</h3>
+    <ol>
+
+           <span class="types"><a class="type" href="https://www.lua.org/manual/5.4/manual.html#6.6">table</a></span>
+
+
+
+    </ol>
+
+
+
+
+</dd>
+    <dt>
+    <a name = "Node:appendChild"></a>
+    <strong>Node:appendChild (child)</strong>
+    </dt>
+    <dd>
+    Append a child node.
+
+
+    <h3>Parameters:</h3>
+    <ul>
+        <li><span class="parameter">child</span>
+            <span class="types"><span class="type">any</span></span>
+
+
+
+        </li>
+    </ul>
+
+    <h3>Returns:</h3>
+    <ol>
+
+           <span class="types"><a class="type" href="https://www.lua.org/manual/5.4/manual.html#6.6">table</a> or <span class="type">nil</span></span>
+
+
+
+    </ol>
+
+
+
+
+</dd>
+    <dt>
+    <a name = "Node:removeChild"></a>
+    <strong>Node:removeChild (child)</strong>
+    </dt>
+    <dd>
+    Remove a child node.
+
+
+    <h3>Parameters:</h3>
+    <ul>
+        <li><span class="parameter">child</span>
+            <span class="types"><a class="type" href="https://www.lua.org/manual/5.4/manual.html#6.6">table</a></span>
+
+
+
+        </li>
+    </ul>
+
+    <h3>Returns:</h3>
+    <ol>
+
+           <span class="types"><a class="type" href="https://www.lua.org/manual/5.4/manual.html#6.6">table</a> or <span class="type">nil</span></span>
+
+
+
+    </ol>
+
+
+
+
+</dd>
+    <dt>
+    <a name = "render"></a>
+    <strong>render (node[, opts])</strong>
+    </dt>
+    <dd>
+    Render a node to HTML.
+
+
+    <h3>Parameters:</h3>
+    <ul>
+        <li><span class="parameter">node</span>
+            <span class="types"><a class="type" href="https://www.lua.org/manual/5.4/manual.html#6.6">table</a></span>
+
+
+
+        </li>
+        <li><span class="parameter">opts</span>
+            <span class="types"><a class="type" href="https://www.lua.org/manual/5.4/manual.html#6.6">table</a></span>
+
+
+
+         (<em>optional</em>)
+        </li>
+    </ul>
+
+    <h3>Returns:</h3>
+    <ol>
+
+           <span class="types"><a class="type" href="https://www.lua.org/manual/5.4/manual.html#6.4">string</a></span>
+
+
+
+    </ol>
+
+
+
+
+</dd>
+    <dt>
+    <a name = "renderPretty"></a>
+    <strong>renderPretty (node[, opts])</strong>
+    </dt>
+    <dd>
+    Render a node to HTML (pretty).
+
+
+    <h3>Parameters:</h3>
+    <ul>
+        <li><span class="parameter">node</span>
+            <span class="types"><a class="type" href="https://www.lua.org/manual/5.4/manual.html#6.6">table</a></span>
+
+
+
+        </li>
+        <li><span class="parameter">opts</span>
+            <span class="types"><a class="type" href="https://www.lua.org/manual/5.4/manual.html#6.6">table</a></span>
+
+
+
+         (<em>optional</em>)
+        </li>
+    </ul>
+
+    <h3>Returns:</h3>
+    <ol>
+
+           <span class="types"><a class="type" href="https://www.lua.org/manual/5.4/manual.html#6.4">string</a></span>
+
+
+
+    </ol>
+
+
+
+
+</dd>
+</dl>
+
+
+</div> <!-- id="content" -->
+</div> <!-- id="main" -->
+<div id="about">
+<i>generated by <a href="http://github.com/lunarmodules/LDoc">LDoc 1.5.0</a></i>
+<i style="float:right;">Last updated 2026-02-09 00:45:59 </i>
+</div> <!-- id="about" -->
+</div> <!-- id="container" -->
+</body>
+</html>

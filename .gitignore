@@ -1,0 +1,3 @@
+*.rock
+!.github/**
+index.html
